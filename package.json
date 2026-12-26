@@ -18,7 +18,7 @@
     "lodash.tolower": "^4.1.2"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "@babel/preset-env": "^7.29.20",
     "jest": "^30.5.2"
   }
